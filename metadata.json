@@ -1,0 +1,5 @@
+{
+  "name": "Counterparty 360 Dashboard",
+  "description": "A high-performance enterprise dashboard for managing counterparties, featuring real-time financial tracking, risk assessment powered by Gemini AI, and interactive data visualizations.",
+  "requestFramePermissions": []
+}
